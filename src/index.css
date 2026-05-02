@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-yellow: #FBBF24;
+  --color-brand-blue: #1E3A8A; /* Very dark blue for text */
+  --color-brand-blue-light: #3B82F6; /* Standard blue */
+  --color-brand-pink: #F43F5E; /* Rose for buttons */
+  --color-brand-green: #22C55E;
+  --color-brand-gray: #4B5563;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: 'Nunito', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--color-brand-gray);
+  background-color: #ffffff;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--color-brand-blue);
+}
